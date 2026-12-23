@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">Port<span>folio.</span></a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="menu" id="menu">☰</div>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+
+        <div class="home-content">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hello, I'm <span>Your Name</span></h1>
+
+            <h2>I'm a <span id="typing"></span></h2>
+
+            <p>
+                Passionate developer who loves creating modern,
+                creative and responsive websites. I enjoy turning
+                ideas into beautiful digital experiences.
+            </p>
+
+            <div class="social-links">
+                <a href="https://github.com/" target="_blank">GitHub</a>
+                <a href="https://linkedin.com/" target="_blank">LinkedIn</a>
+            </div>
+
+            <div class="buttons">
+                <a href="#projects" class="btn">View Projects</a>
+                <a href="#contact" class="btn outline">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="profile">
+            <img src="https://placehold.co/400x400/24133d/ffffff?text=Your+Photo"
+                 alt="Your Profile Photo">
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <h2 class="heading">About <span>Me</span></h2>
+
+        <div class="about-content">
+            <h3>Web Developer & Creative Thinker</h3>
+
+            <p>
+                I am a passionate and enthusiastic developer interested
+                in web development and technology. I love building
+                responsive websites with attractive designs.
+
+                My goal is to improve my skills, learn new technologies
+                and create useful projects that make a difference.
+            </p>
+
+            <a href="#contact" class="btn">Let's Talk</a>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <h2 class="heading">My <span>Skills</span></h2>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <div class="progress"><div style="width:90%"></div></div>
+                <span>90%</span>
+            </div>
+
+            <div class="skill-card">
+                <h3>CSS</h3>
+                <div class="progress"><div style="width:85%"></div></div>
+                <span>85%</span>
+            </div>
+
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <div class="progress"><div style="width:75%"></div></div>
+                <span>75%</span>
+            </div>
+
+            <div class="skill-card">
+                <h3>Python</h3>
+                <div class="progress"><div style="width:70%"></div></div>
+                <span>70%</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+        <h2 class="heading">My <span>Projects</span></h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <div class="project-icon">💻</div>
+                <h3>Portfolio Website</h3>
+                <p>A personal responsive website built using HTML, CSS and JavaScript.</p>
+                <a href="#contact">View Project →</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">🧮</div>
+                <h3>Calculator App</h3>
+                <p>A simple and attractive calculator application using JavaScript.</p>
+                <a href="#contact">View Project →</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">🌐</div>
+                <h3>Landing Page</h3>
+                <p>A modern and responsive landing page with creative design.</p>
+                <a href="#contact">View Project →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <h2 class="heading">Contact <span>Me</span></h2>
+
+        <p>Have a project or opportunity? Let's connect!</p>
+
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" rows="6" placeholder="Your Message" required></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+
+        <p id="response"></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Your Name | All Rights Reserved.</p>
+        <a href="#home">Back to Top ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
